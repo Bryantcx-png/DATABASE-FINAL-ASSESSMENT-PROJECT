@@ -1,0 +1,93 @@
+body { font-family: 'Segoe UI', sans-serif; background: #f4f4f4; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+.container { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 400px; }
+h2 { text-align: center; color: #333; }
+.form-group { margin-bottom: 15px; }
+label { display: block; margin-bottom: 5px; font-weight: bold; }
+input, select { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+button, .btn { width: 100%; padding: 10px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; text-decoration: none; display: inline-block; text-align: center; }
+button:hover, .btn:hover { background: #0056b3; }
+.result-box { width: 500px; }
+.code-block { background: #2d2d2d; color: #00ff00; padding: 10px; border-radius: 4px; margin-top: 15px; font-family: monospace; word-break: break-all; }
+.metric-card { padding: 10px; border-radius: 4px; text-align: center; margin-bottom: 15px; color: white; }
+.danger { background-color: #dc3545; } /* Red for successful hack */
+.safe { background-color: #28a745; }   /* Green for blocked/failed */
+.note { font-size: 0.8rem; color: #666; text-align: center; margin-top: 15px; }
+/* REFERENCE SECTION STYLES */
+.reference-section {
+    margin-top: 30px;
+    border-top: 2px dashed #e5e7eb;
+    padding-top: 20px;
+}
+
+.reference-section h3 {
+    font-size: 1rem;
+    color: #1f2937;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.table-wrapper {
+    overflow-x: auto; /* Handles small screens */
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+.reference-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+    background: #fff;
+}
+
+.reference-table th {
+    background-color: #f3f4f6;
+    color: #374151;
+    font-weight: 700;
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #d1d5db;
+}
+
+.reference-table td {
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    vertical-align: top;
+    color: #4b5563;
+    line-height: 1.4;
+}
+
+.reference-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Code snippet styling */
+.reference-table code {
+    background-color: #f0fdf4; /* Light green background */
+    color: #166534; /* Dark green text */
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 0.8rem;
+    border: 1px solid #bbf7d0;
+    display: inline-block;
+    word-break: break-all;
+}
+
+/* Category column styling */
+.category {
+    background-color: #fafafa;
+    border-right: 1px solid #e5e7eb;
+    color: #111827;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .lab-container { width: 95%; margin: 10px; }
+    .reference-table th, .reference-table td { padding: 8px; font-size: 0.75rem; }
+}
